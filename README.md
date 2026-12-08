@@ -6,4 +6,4 @@
 👉 **[Read the full documentation and architecture here](https://AsaadBLK.github.io/EdgeCortex-Privacy-Filters/)**
 
 ---
-*Maintainer: Asaad - Systems Orchestrator*
+* Maintainer: Asaad *
